@@ -14,7 +14,7 @@
       { "title": "QuickQR", "width": 1200, "height": 860, "minWidth": 420, "minHeight": 640, "backgroundColor": "#EEF0F3", "theme": null }
     ],
     "security": {
-      "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost",
+      "csp": "default-src 'self'; img-src 'self' data: blob: https://storage.ko-fi.com; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost",
       "devCsp": null
     }
   },
