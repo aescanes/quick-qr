@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0](https://github.com/aescanes/quick-qr/releases/tag/v0.5.0) - 2026-12-01
+
 ### Added
 
 - "Buy me a coffee" support banner (Ko-fi) at the top of the page and in the footer.
