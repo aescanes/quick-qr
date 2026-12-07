@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0](https://github.com/aescanes/quick-qr/releases/tag/v0.6.0) - 2026-12-07
+
 ### Added
 
 - Optional visit statistics on the hosted website via Google Analytics, loaded only after the visitor accepts a consent banner (changeable from the footer). Not loaded in the desktop app or when Do Not Track is on; QR contents are never sent.
