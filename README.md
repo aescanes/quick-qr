@@ -1,6 +1,6 @@
 <h1><img src="docs/images/wordmark.svg" alt="QuickQR" height="56"></h1>
 
-Make good-looking QR codes from text or URLs. One TypeScript codebase runs as a **web app** and as a native **desktop app** (macOS, Windows, Linux) via [Tauri](https://tauri.app). Everything runs on your device; nothing is uploaded.
+Make good-looking QR codes from text or URLs. One TypeScript codebase runs as a **web app** and as a native **desktop app** (macOS, Windows, Linux) via [Tauri](https://tauri.app). Everything runs on your device; your QR content is never uploaded.
 
 ![QuickQR page](/docs/images/quickqr-page.png)
 
@@ -41,6 +41,10 @@ npm run tauri build   # installer for the current OS -> src-tauri/target/release
 | PNG export | canvas rasterisation of the SVG |
 
 With a logo set, error correction is forced to **High (30%)** and the modules under the logo are removed. Logo size is capped at 28% of the width to keep codes scannable.
+
+## Privacy
+
+QR generation happens entirely on your device, and your content is never uploaded. The **hosted website** (not the desktop app) can use Google Analytics 4 to count visits, but only if you click *Allow* in the banner. It is skipped when your browser sends Do Not Track, and you can change your choice any time via the *Analytics* link in the footer. Your choice is kept in `localStorage` under `quickqr:consent:v1`. The measurement ID is not in the source: it is read from `VITE_GA_ID` at build time (the Pages workflow takes it from the `GA_ID` repository variable), and analytics stays off when it is unset.
 
 ## Releases
 

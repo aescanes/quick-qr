@@ -1,10 +1,13 @@
 import "./style.css";
+import { initAnalytics } from "./analytics";
 import { QRError, renderSvg, type Options } from "./render";
 import { withPngDpi } from "./png";
 import { MAX_PNG_PX, MIN_DOT_MM, cmToPx, dotMm, pxToCm } from "./print";
 import { saveFile, svgToPng } from "./save";
 import { clearSettings, loadSettings, saveSettings, type Settings } from "./settings";
 import { contrastWarning, mixHex } from "./contrast";
+
+initAnalytics();
 
 const $ = <T extends HTMLElement = HTMLInputElement>(id: string) => document.getElementById(id) as T;
 

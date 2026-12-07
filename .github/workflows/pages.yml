@@ -36,6 +36,8 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci
       - run: npm run build
+        env:
+          VITE_GA_ID: ${{ vars.GA_ID }} # repository variable (Settings > Secrets and variables > Actions > Variables)
       - uses: actions/upload-pages-artifact@v5
         with: { path: dist }
       - id: deploy
